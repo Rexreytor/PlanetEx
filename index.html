@@ -1,0 +1,243 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Mundo Animal - Felinos y Cánidos</title>
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Segoe UI',sans-serif;
+}
+
+body{
+    background:#0f172a;
+    color:white;
+    line-height:1.6;
+}
+
+/* Navbar */
+nav{
+    background:rgba(0,0,0,0.8);
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:15px 50px;
+    position:sticky;
+    top:0;
+    z-index:1000;
+    backdrop-filter: blur(10px);
+}
+
+.logo{
+    font-size:28px;
+    font-weight:bold;
+    color:#facc15;
+}
+
+nav ul{
+    list-style:none;
+    display:flex;
+    gap:20px;
+}
+
+nav ul li a{
+    text-decoration:none;
+    color:white;
+    padding:10px 15px;
+    border-radius:8px;
+    transition:0.3s;
+}
+
+nav ul li a:hover{
+    background:#facc15;
+    color:black;
+}
+
+/* Hero */
+.hero{
+    height:90vh;
+    background:linear-gradient(rgba(0,0,0,0.5),rgba(0,0,0,0.7)),
+    url('https://images.unsplash.com/photo-1546182990-dffeafbe841d');
+    background-size:cover;
+    background-position:center;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    text-align:center;
+}
+
+.hero-content h1{
+    font-size:4rem;
+    margin-bottom:20px;
+}
+
+.hero-content p{
+    font-size:1.3rem;
+    max-width:700px;
+}
+
+/* Secciones */
+section{
+    padding:80px 10%;
+}
+
+.section-title{
+    text-align:center;
+    font-size:3rem;
+    margin-bottom:50px;
+    color:#facc15;
+}
+
+/* Cards */
+.cards{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(300px,1fr));
+    gap:30px;
+}
+
+.card{
+    background:#1e293b;
+    border-radius:20px;
+    overflow:hidden;
+    box-shadow:0 10px 20px rgba(0,0,0,0.4);
+    transition:0.4s;
+}
+
+.card:hover{
+    transform:translateY(-10px);
+}
+
+.card img{
+    width:100%;
+    height:250px;
+    object-fit:cover;
+}
+
+.card-content{
+    padding:20px;
+}
+
+.card-content h3{
+    color:#facc15;
+    margin-bottom:10px;
+}
+
+.card-content p{
+    color:#d1d5db;
+}
+
+/* Footer */
+footer{
+    text-align:center;
+    background:#020617;
+    padding:25px;
+    margin-top:40px;
+}
+
+/* Responsive */
+@media(max-width:768px){
+.hero-content h1{
+    font-size:2.5rem;
+}
+
+nav{
+    flex-direction:column;
+    gap:10px;
+}
+}
+</style>
+
+</head>
+<body>
+
+<nav>
+    <div class="logo">🐾 Mundo Animal</div>
+    <ul>
+        <li><a href="#felinos">Felinos</a></li>
+        <li><a href="#canidos">Cánidos</a></li>
+    </ul>
+</nav>
+
+<header class="hero">
+    <div class="hero-content">
+        <h1>Felinos & Cánidos</h1>
+        <p>
+            Descubre algunas de las especies más impresionantes del reino animal:
+            leopardos de las nieves, jaguares, lobos y zorros.
+        </p>
+    </div>
+</header>
+
+<!-- FELINOS -->
+<section id="felinos">
+    <h2 class="section-title">🐱 Familia Felinos</h2>
+
+    <div class="cards">
+
+        <div class="card">
+            <img src="https://images.unsplash.com/photo-1602491453631-e2a5ad90a131" alt="Leopardo de las nieves">
+            <div class="card-content">
+                <h3>Leopardo de las Nieves</h3>
+                <p>
+                    Habita las montañas de Asia Central. Su espeso pelaje le permite
+                    soportar temperaturas extremas y camuflarse entre la nieve.
+                </p>
+            </div>
+        </div>
+
+        <div class="card">
+            <img src="https://images.unsplash.com/photo-1549366021-9f761d450615" alt="Jaguar">
+            <div class="card-content">
+                <h3>Jaguar</h3>
+                <p>
+                    El felino más grande de América. Es un cazador poderoso,
+                    excelente nadador y una especie fundamental para los ecosistemas
+                    tropicales.
+                </p>
+            </div>
+        </div>
+
+    </div>
+</section>
+
+<!-- CANIDOS -->
+<section id="canidos">
+    <h2 class="section-title">🐺 Familia Cánidos</h2>
+
+    <div class="cards">
+
+        <div class="card">
+            <img src="https://images.unsplash.com/photo-1516934024742-b461fba47600" alt="Lobo">
+            <div class="card-content">
+                <h3>Lobo</h3>
+                <p>
+                    Animal social que vive en manadas organizadas. Es uno de los
+                    depredadores más emblemáticos del hemisferio norte.
+                </p>
+            </div>
+        </div>
+
+        <div class="card">
+            <img src="https://images.unsplash.com/photo-1474511320723-9a56873867b5" alt="Zorro">
+            <div class="card-content">
+                <h3>Zorro</h3>
+                <p>
+                    Destaca por su inteligencia, agilidad y capacidad de adaptación.
+                    Puede encontrarse en diversos ecosistemas alrededor del mundo.
+                </p>
+            </div>
+        </div>
+
+    </div>
+</section>
+
+<footer>
+    <p>© <?php echo date("Y"); ?> Mundo Animal | Felinos y Cánidos</p>
+</footer>
+
+</body>
+</html>
